@@ -19,12 +19,30 @@ The input directory should have the following structure:
 
 ```
 .
-├── embeddings.npy
 ├── hierarchical-level.txt
 ├── test.fasta
 ├── train.fasta
 ├── val.fasta
 ```
+
+### Additional File for Training from Embeddings
+
+When training from pre-computed embeddings, the following file is also required:
+
+```
+.
+├── embeddings.npy
+```
+
+### File Descriptions
+
+- `hierarchical-level.txt`: Contains the hierarchical level information.
+- `test.fasta`: FASTA file for test data.
+- `train.fasta`: FASTA file for training data.
+- `val.fasta`: FASTA file for validation data.
+- `embeddings.npy`: Contains the pre-computed embeddings (only required when training from embeddings).
+
+All files must be named exactly as specified above.
 
 ## Script Usage
 
