@@ -5,13 +5,6 @@
 
 The Scorpio Triplet Trainer is a tool for training triplet networks using contrastive learning on any data with hierarchical information. This guide provides instructions on how to use the `triplet_trainer.py` script, including the necessary arguments and example usage.
 
-## Installation
-
-Ensure you have the required dependencies installed. You can install them using:
-
-```bash
-pip install -r requirements.txt
-```
 
 ## Input Structure
 
