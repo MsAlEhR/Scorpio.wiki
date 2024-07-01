@@ -1,4 +1,4 @@
-```markdown
+
 # Scorpio Triplet Trainer User Guide
 
 ## Introduction
