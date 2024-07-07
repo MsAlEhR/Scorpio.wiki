@@ -61,7 +61,7 @@ The script accepts the following arguments:
 To run the triplet trainer using a pre-trained model, use the following command:
 
 ```bash
-%time
+
 scorpio triplet_trainer \
     --output "./output" \
     --input "./input" \
@@ -79,7 +79,7 @@ scorpio triplet_trainer \
 To run the triplet trainer using embeddings directly without a pre-trained model, use the following command:
 
 ```bash
-%time
+
 scorpio triplet_trainer \
     --output "./output" \
     --input "./input" \
