@@ -62,7 +62,7 @@ To run the triplet trainer using a pre-trained model, use the following command:
 
 ```bash
 %time
-!python triplet_trainer.py \
+scorpio triplet_trainer \
     --output "./output" \
     --input "./input" \
     --learning_rate 0.0001 \
@@ -80,7 +80,7 @@ To run the triplet trainer using embeddings directly without a pre-trained model
 
 ```bash
 %time
-!python triplet_trainer.py \
+scorpio triplet_trainer \
     --output "./output" \
     --input "./input" \
     --learning_rate 0.0001 \
