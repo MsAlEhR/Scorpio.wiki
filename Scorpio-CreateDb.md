@@ -30,7 +30,7 @@ To run the `createdb.py` script, use the following command:
 
 ```bash
 
-!python createdb.py  --scorpio_model "../SweatTriplet/log/data-full-gene-6mer-freq/100_epoch_numclass_5_gene_256_btchsize_prev_loss_batch_har_False/" \
+scorpio createdb.py  --scorpio_model "./scorpio_model_output" \
                      --db_fasta "./data/data-amr/train.fasta" \
                      --val_fasta "./data/data-amr/train.fasta" \
                      --metadata "./data/data-amr/metadata.csv" \
