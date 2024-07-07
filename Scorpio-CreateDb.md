@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The `createdb` script is used to create a database for the Scorpio model. This guide provides instructions on how to use the `createdb.py` script, including the necessary arguments and example usage.
+The `createdb` module is used to create a database for the Scorpio model. This guide provides instructions on how to use the `createdb.py` script, including the necessary arguments and example usage.
 
 
 
@@ -26,11 +26,11 @@ The script accepts the following arguments:
 
 ### Example Command
 
-To run the `createdb.py` script, use the following command:
+To run the `createdb(createdb.py)` module, use the following command:
 
 ```bash
 
-scorpio createdb.py  --scorpio_model "./scorpio_model_output" \
+scorpio createdb  --scorpio_model "./scorpio_model_output" \
                      --db_fasta "./data/data-amr/train.fasta" \
                      --val_fasta "./data/data-amr/train.fasta" \
                      --metadata "./data/data-amr/metadata.csv" \
