@@ -25,7 +25,7 @@ The script accepts the following arguments:
 To run the `inference.py` module, use the following command:
 
 ```bash
-inference.py --db_path "./new_out/" \
+scorpio inference --db_path "./new_out/" \
              --number_hit 30 \
              --test_fasta "./data/data-amr/test.fasta" \
              --test_embedding "" \
