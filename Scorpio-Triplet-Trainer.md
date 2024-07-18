@@ -27,7 +27,7 @@ The input directory should have the following structure:
 
 ### Additional File for Training from Embeddings
 
-When training from pre-computed embeddings, the following file is also required:
+When training from pre-computed embeddings, the following file is also required: (numpy format)
 
 ```
 .
