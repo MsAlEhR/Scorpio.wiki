@@ -5,6 +5,13 @@
 
 The Scorpio Triplet Trainer is a tool for training triplet networks using contrastive learning on any data with hierarchical information. This guide provides instructions on how to use the `triplet_trainer.py` script, including the necessary arguments and example usage.
 
+## Data Gene-Taxa Model
+For training the gene-taxa model with full genes, we have included the data in this Zenodo record: [Zenodo](https://zenodo.org/record/12175913). Please follow the instructions below to fully download the data. This data can be used with the `Triplet_trainer` to train and save the model:
+
+```bash
+wget https://zenodo.org/api/records/12175913/files-archive -O scorpio-gene-taxa.zip
+unzip scorpio-gene-taxa.zip -d scorpio-gene-taxa
+```
 
 ## Input Structure
 
@@ -64,7 +71,7 @@ To run the triplet trainer using a pre-trained model, use the following command:
 
 scorpio triplet_trainer \
     --output "./output" \
-    --input "./input" \
+    --input "./scorpio-gene-taxa" \
     --learning_rate 0.0001 \
     --batch_size 4 \
     --num_epochs 2 \
