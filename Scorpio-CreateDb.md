@@ -34,8 +34,6 @@ scorpio createdb  --scorpio_model "./scorpio_model_output" \
                      --db_fasta "./data/data-amr/train.fasta" \
                      --val_fasta "./data/data-amr/train.fasta" \
                      --metadata "./data/data-amr/metadata.csv" \
-                     --db_embedding "" \
-                     --val_embedding "" \
                      --cal_kmer_freq True \
                      --output "new_out" \
                      --max_len 2096 \
