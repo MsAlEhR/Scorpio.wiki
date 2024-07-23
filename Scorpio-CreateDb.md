@@ -30,7 +30,7 @@ To run the `createdb(createdb.py)` module, use the following command:
 
 ```bash
 
-scorpio createdb  --scorpio_model "./scorpio_model_output" \
+scorpio createdb  --scorpio_model "./models/Scorpio-6Freq" \
                      --db_fasta "./data/data-amr/train.fasta" \
                      --val_fasta "./data/data-amr/val.fasta" \
                      --metadata "./data/data-amr/metadata.csv" \
