@@ -28,7 +28,6 @@ To run the `inference.py` module, use the following command:
 scorpio inference --db_path "./new_out/" \
              --number_hit 30 \
              --test_fasta "./data/data-amr/test.fasta" \
-             --test_embedding "" \
              --output "my_out" \
              --scorpio_model "./scorpio_model_output" \
              --max_len 2096 \
