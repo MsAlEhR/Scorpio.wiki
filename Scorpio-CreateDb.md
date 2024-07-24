@@ -35,7 +35,7 @@ scorpio createdb  --scorpio_model "./models/Scorpio-6Freq" \
                      --val_fasta "./data/data-amr/val.fasta" \
                      --metadata "./data/data-amr/metadata.csv" \
                      --cal_kmer_freq True \
-                     --output "new_out" \
+                     --output "db_path" \
                      --max_len 2096 \
                      --num_distance 2000 \
                      --batch_size 100
