@@ -527,13 +527,4 @@ plt.show()
 
 ```
 
-
-    
-![png](output_26_0.png)
-    
-
-
-
-```python
-
-```
+![X](https://github.com/MsAlEhR/Scorpio/blob/main/output_26_0.png)
