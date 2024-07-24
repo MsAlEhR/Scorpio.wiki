@@ -1,4 +1,3 @@
-# Running Scorpio for AMR Analysis with Singularity
 
 ## Overview
 
