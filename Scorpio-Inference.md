@@ -25,13 +25,9 @@ The script accepts the following arguments:
 To run the `inference.py` module, use the following command:
 
 ```bash
-scorpio inference --db_path "./new_out/" \
-             --number_hit 30 \
+scorpio inference --db_path "./db_path/" \
+             --number_hit 10 \
              --test_fasta "./data/data-amr/test.fasta" \
              --output "output_results" \
-             --scorpio_model "./scorpio_model_output" \
-             --max_len 2096 \
-             --batch_size 100 \
-             --cal_kmer_freq True
 ```
 
