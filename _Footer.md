@@ -1,7 +1,5 @@
 ### Scorpio Project Home Page
 
-Welcome to the Scorpio Project Wiki! Below is a list of available modules and user guides:
-
 ---
 
 1. [Scorpio CreateDb User Guide](https://github.com/MsAlEhR/Scorpio/wiki/Scorpio-CreateDb)
