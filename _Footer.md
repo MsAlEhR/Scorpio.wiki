@@ -8,7 +8,7 @@
 
 [3. Scorpio Triplet Trainer User Guide](https://github.com/MsAlEhR/Scorpio/wiki/3.-Scorpio-Triplet-Trainer-Module)
 
-[4. Running Scorpio for AMR Analysis with Singularity](https://github.com/MsAlEhR/Scorpio/wiki/4.-Running-Scorpio-for-AMR-Analysis-with-Singularity)
+[4. Running Scorpio for AMR Analysis ](https://github.com/MsAlEhR/Scorpio/wiki/4.-Running-Scorpio-for-AMR-Analysis)
 
 ---
 
